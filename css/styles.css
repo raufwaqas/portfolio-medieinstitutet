@@ -1,0 +1,48 @@
+/* font */
+@import 
+url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+:root {
+    /* Färg */
+    --primary: #ebff00;
+    --secondary: #000;
+    --tertiary: #1a866b;
+    --sacre: #b7b6af;
+    --silver: #8b8b8b;
+    --mid-silver: #e0e0df;
+    --grey: #f4f4f1;
+    --vit: #fff;
+    
+    /* padding */
+    --padding-xxl: 4rem;
+    --padding-xl: 3rem;
+    --padding-l: 2rem;
+    --padding-m: 1rem;
+    --padding-s: 0.5rem;
+    --padding-page: 1.8rem;
+
+    /* font */
+    --typography: "Inter", sans-serif;
+ }
+ 
+ *, 
+ *::before, 
+ *::after{
+    box-sizing: border-box;
+ }
+
+body{
+    margin: 0;
+    padding: 0;;
+}
+
+.master{
+    height: 500px;
+    background-color: var(--secondary);
+    border-radius: 0rem 0rem 1.5rem 1.5rem;
+}
+
+.footer-main{
+min-height: 150px;
+background-color: var(--vit);
+}
